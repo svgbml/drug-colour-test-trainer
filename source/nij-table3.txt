@@ -1,0 +1,28 @@
+# NIJ Standard-0604.01, Table 3, page 11: does a colour appear with A.1 to A.12? Used to know which substances give no colour.
+Acetaminophen|---+-+-+----
+Alprazolam|------------
+Aspirin|---++---+---
+Baking Soda|-------+--+-
+Brompheniramine Maleate|+--+--------
+Chlordiazepoxide HCl|+-----------
+Chlorpromazine HCl|+--+++-+++--
+Contac|---+----++--
+Diazepam|------------
+Doxepin HCl|+--+++--++--
+Dristan|---+++-+++--
+Ephedrine HCl|+-----------
+Exedrine|---+++-++++-
+Hydrocodone tartrate|+--------+--
+Mace|--++++--++--
+Meperidine HCl|+---+-------
+Methaqualone|---+--------
+Methylphenidate HCl|+--++------+
+Nutmeg|--+------+--
+Phencyclidine HCl|+-----------
+Propoxyphene HCl|+--++---++--
+Pseudoephedrine HCl|+-----------
+Quinine HCl|+--+--------
+Salt|---+--------
+Sugar|----+---++--
+Tea|--+-------+-
+Tobacco|----------+-

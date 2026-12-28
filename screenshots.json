@@ -1,0 +1,9 @@
+{
+  "build": "node build.js",
+  "page": "dist/Drug-Colour-Test-Trainer.html",
+  "height": 900,
+  "shots": [
+    { "name": "case", "alt": "Een zaak waarbij de tweede test net is gedaan", "steps": [{ "run": "openCase('1-0010'); answerCase(current.alike); answerCase([current.second]); window.scrollTo(0, 390)" }, { "wait": 900 }] },
+    { "name": "chart", "alt": "De kleurenkaart met cocaïne en kobaltthiocyanaat gekozen", "steps": [{ "click": "[data-mode=chart]" }, { "run": "cell = ['Cocaine HCl', 'A.1']; renderChart()" }, { "wait": 200 }] }
+  ]
+}
