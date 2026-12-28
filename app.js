@@ -229,6 +229,7 @@ function renderResults() {
   const tried = Game.reagents.filter((r) => results[r]);
   $('results').replaceChildren(...(tried.length ? tried.map((r) => el('tr', {}, el('th', { scope: 'row' }, reagentName(r)), el('td', {}, t('resultsRow', { n: results[r].right, all: results[r].all })))) : [el('tr', {}, el('td', {}, t('resultsNone')))]));
   $('clear').disabled = !tried.length;
+  showProgress($('results'), tried.map((r) => [...REAGENTS[r], results[r].right, results[r].all]));
 }
 function render() { // called at the start, after an answer and after a change of language
   for (const b of $('modes').children) b.ariaCurrent = b.dataset.mode === mode ? 'true' : null;
